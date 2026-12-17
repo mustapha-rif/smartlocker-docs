@@ -1,0 +1,10 @@
+# site_name: My Docs
+site_name: Smart Locker Documentation
+
+nav:
+  - Home: index.md
+  - Monitoring: monitoring.md
+  - Monthly Patching: patching.md
+
+theme:
+  name: mkdocs
